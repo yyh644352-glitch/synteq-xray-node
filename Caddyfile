@@ -4,7 +4,12 @@
 
 :{$PORT}
 
-@ws path /ws-e11f5929
-reverse_proxy @ws 127.0.0.1:10000
+log
 
-respond "ok" 200
+handle /ws-e11f5929 {
+	reverse_proxy 127.0.0.1:10000
+}
+
+handle {
+	respond "ok" 200
+}
