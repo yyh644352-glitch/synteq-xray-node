@@ -1,0 +1,1 @@
+{"description":"Minimal Node.js WebSocket application server","engines":{"node":">=18"},"name":"ws-node-app","private":true,"scripts":{"start":"node server.mjs"},"type":"module","version":"1.0.0"}
